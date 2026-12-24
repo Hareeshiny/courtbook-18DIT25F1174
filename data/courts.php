@@ -26,7 +26,7 @@ return [
         'type' => 'Badminton',
         'normalRate' => 12.00,
         'peakRate' => 18.00
-    ],
+    ]
 
     'C03' => [
         'id' => 'C03',
